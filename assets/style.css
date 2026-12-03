@@ -542,6 +542,7 @@ a:focus-visible, .badge:focus-visible {
 .daily-upsell { border: 1px solid #24365a; border-radius: 16px; padding: 18px; }
 .daily-upsell h2 { margin: 0 0 4px; font-size: 1.15rem; color: #fff; }
 .daily-upsell p { margin: 0 0 14px; color: var(--on-navy); font-size: 0.95rem; }
+.upsell-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .hero .daily-upsell-cta {
   display: inline-flex;
   align-items: center;
