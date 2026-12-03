@@ -334,6 +334,7 @@ FOOT = """
 """
 
 APP_URL = "https://apps.apple.com/gb/app/airport-codes-quiz/id6748875659"
+PLAY_URL = "https://play.google.com/store/apps/details?id=com.amateurgames1.airportcodesquiz"
 
 
 def schema_block(obj):
@@ -495,10 +496,13 @@ def airport_page(a, airports):
 
       <aside class="ap-side">
         <div class="panel ap-cta accent-sky">
-          <p class="ap-cta-kicker">Free on iPhone</p>
+          <p class="ap-cta-kicker">Free on iPhone and Android</p>
           <h2>Know {code}? Try 999 more.</h2>
           <p>Airport Codes Quiz adds a Daily Challenge, Time Attack and Survival modes, and 1,000 codes.</p>
-          <a class="ap-cta-btn" href="{APP_URL}">Get Airport Codes Quiz</a>
+          <div class="upsell-actions">
+            <a class="ap-cta-btn" href="{APP_URL}" aria-label="Get Airport Codes Quiz on the App Store">App Store</a>
+            <a class="ap-cta-btn" href="{PLAY_URL}" aria-label="Get Airport Codes Quiz on Google Play">Google Play</a>
+          </div>
         </div>
         <div class="panel ap-cta">
           <h2>Play in your browser</h2>
