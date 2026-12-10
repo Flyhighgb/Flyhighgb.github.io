@@ -492,6 +492,7 @@ def airport_page(a, airports):
     for q, ans in faqs:
         parts.append(f"          <details><summary>{e(q)}</summary><p>{e(ans)}</p></details>\n")
     parts.append(f"""        </section>
+        <div class="ad-slot" data-ad="native"></div>
       </div>
 
       <aside class="ap-side">
@@ -509,11 +510,12 @@ def airport_page(a, airports):
           <p><a href="/daily">Daily Departure</a>: five codes a day, the same for everyone.</p>
           <p><a href="/play">Quick Play</a>: unlimited ten-question rounds by region.</p>
         </div>
+        <div class="ad-slot" data-ad="rect"></div>
       </aside>
     </div>
   </main>
 """)
-    parts.append(FOOT.format(scripts='  <script src="/assets/airport-quiz.js" defer></script>\n'))
+    parts.append(FOOT.format(scripts='  <script src="/assets/airport-quiz.js" defer></script>\n  <script src="/assets/ads.js" defer></script>\n'))
     return "".join(parts)
 
 

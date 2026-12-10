@@ -1025,3 +1025,13 @@ a.code-inline:hover { background: #16233a; }
 .guide-sources h2 { font-size: 1.1rem; margin: 0 0 8px; }
 .guide-sources ul { margin: 0 0 8px; }
 .guide-sources li { margin-bottom: 4px; }
+
+/* Ad slots (Adsterra, assets/ads.js) */
+.ad-slot { margin: 32px auto; text-align: center; max-width: 100%; overflow: hidden; }
+.ad-slot::before {
+  content: "Advertisement"; display: block; margin-bottom: 6px;
+  font: 600 0.7rem/1 var(--font-body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft);
+}
+.ad-slot iframe { display: block; margin: 0 auto; max-width: 100%; }
+.ad-slot[data-ad="native"] { text-align: left; }
+.ap-side .ad-slot { margin: 0 auto; }
