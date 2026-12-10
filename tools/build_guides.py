@@ -705,6 +705,7 @@ def guide_page(g, codes):
     <article class="wrap prose guide-body">
 {link_codes(g['body'], codes)}
 {sources_block(g)}
+      <div class="ad-slot" data-ad="banner"></div>
       <div class="panel guide-cta">
         <h2>Test yourself</h2>
         <p>Play today's <a href="/daily">Daily Departure</a>, or a round of <a href="/play">Quick Play</a>. Want all 1,000 codes? Get <a href="/airport-codes-quiz">Airport Codes Quiz</a>, free on iPhone and Android.</p>
@@ -714,8 +715,9 @@ def guide_page(g, codes):
       <h2 id="more-title">More guides</h2>
       <div class="guide-cards">{more}</div>
     </section>
+    <div class="wrap"><div class="ad-slot" data-ad="native"></div></div>
   </main>
-""" + FOOT.format(scripts=""))
+""" + FOOT.format(scripts='  <script src="/assets/ads.js" defer></script>\n'))
 
 
 def index_page():
